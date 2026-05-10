@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect with Me | Space Edition</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            /* Background Tema Planet & Luar Angkasa */
+            background: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Overlay gelap agar teks lebih kontras */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 420px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 10px 32px rgba(0, 0, 0, 0.5);
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #00d2ff;
+            margin-bottom: 15px;
+            object-fit: cover;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        p {
+            color: #e0e0e0;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        .link-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .link-item:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.03);
+            border-color: #00d2ff;
+            box-shadow: 0 0 15px rgba(0, 210, 255, 0.4);
+        }
+
+        /* Animasi Mengambang */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .container {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Foto Profil -->
+        <img src="https://via.placeholder.com/150" alt="Profile" class="profile-img">
+        
+        <h1>Ferdi Dev</h1>
+        <p>Exploring the Digital Galaxy</p>
+
+        <div class="link-list">
+            <!-- Portofolio -->
+            <a href="#" class="link-item">🌐 MY PORTOFOLIO</a>
+            
+            <!-- WhatsApp -->
+            <a href="https://wa.me/081574656254" class="link-item" target="_blank">💬 WHATSAPP</a>
+            
+            <!-- Facebook -->
+            <a href="https://facebook.com/ferdi.yansah.3139" class="link-item" target="_blank">🔵 FACEBOOK</a>
+            
+            <!-- Telegram -->
+            <a href="https://t.me/Ferdi02173" class="link-item" target="_blank">✈️ TELEGRAM</a>
+            
+            <!-- Instagram -->
+            <a href="https://instagram.com/ferd_i03" class="link-item" target="_blank">📸 INSTAGRAM</a>
+        </div>
+
+        <footer>
+            SPACE SYSTEM &bull; 2026
+        </footer>
+    </div>
+
+</body>
+</html>
